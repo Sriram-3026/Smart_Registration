@@ -2,7 +2,7 @@
 
 A responsive student registration form with real-time validation and a simulated mobile OTP verification flow. Built as a front-end project to practice DOM manipulation, form handling and responsive design.
 
-**Live Demo:** https://sriram-3026.github.io/smart-registration/
+**Live Demo:** https://sriram-3026.github.io/Smart_Registration/
 
 ## Tech Stack
 
